@@ -25,7 +25,7 @@ You can download the repo in your home and follow the instructions. The `script/
 
 # The script
 
-You'll find the script here in the repo into `script/darklight` directory. Feel free to use a different directory, just make sure to update the path inside the files mentioned in the following chapters. 
+You'll find the `darklight.sh` script into `script/darklight` directory. Feel free to use a different directory, just make sure to update the path inside the files mentioned in the following chapters. 
 
 As you can see it's just an if/else statement that changes the content of `$HOME/.config/cosmic/com.system76.CosmicTheme.Mode/v1/is_dark` file:
 
