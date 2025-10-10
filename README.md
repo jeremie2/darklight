@@ -66,7 +66,7 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
     [Desktop Entry]
     Version=1.0
     Name=Darklight
-    Comment=Cambia tema
+    Comment=Change theme
     Exec=/home/mario/script/darklight/darklight.sh
     Icon=/home/mario/script/darklight/icon.png
     Terminal=false
