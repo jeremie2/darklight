@@ -77,8 +77,11 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
 
 Here a couple of screen-shots of the menu icon in both situation with light theme:
 
+![Light theme](screenshots/screenshot_light.png "Light")
 
-![Light theme](screenshot_light.png "Light")
+and dark theme:
+
+![Dark theme](screenshots/screenshot_dark.png "Dark")
 
 
 # The keyboard shortcut
