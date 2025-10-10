@@ -21,6 +21,8 @@ The idea is to create a bash script that turns light theme into dark by changing
 - keyboard shortcut;
 - terminal command alias.
 
+You can download the repo in your home and follow the instructions. The `script/darklight` directory contains the script and the icon.
+
 # The script
 
 You'll find the script here in the repo into `script/darklight` directory. Feel free to use a different directory, just make sure to update the path inside the files mentioned in the following chapters. 
@@ -70,8 +72,9 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
     Terminal=false
     Type=Application
     Categories=Utility;Application;
-    
     ```
+
+    This repo provides an icon inside `script/darklight`. Feel free to use a different one if it doesn't match with the theme you are using.
 
 3. Save the file and close it. If you don't find the icon in the Application menu just restart the session.
 
