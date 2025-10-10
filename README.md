@@ -15,7 +15,7 @@ If the light theme is in use there will be:
 false
 ```
 
-So the idea is to create a bash script that turns light theme into dark and vice versa. This command will be used in two different way:
+So the idea is to create a bash script that turns light theme into dark by changing `false` into `true` and vice versa. This command will be used in two different way:
 
 - by the **dl** terminal command alias;
 - by clicking on a custom icon which will appear in the Application menu.
