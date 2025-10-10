@@ -86,6 +86,8 @@ and dark theme:
 
 ![Dark theme](screenshots/screenshot_dark.png "Dark")
 
+Just click on it to change to switch theme.
+
 
 # The keyboard shortcut
 
@@ -94,7 +96,7 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
 1. Open **COSMIC Settings** and select Input ***Devices → Keyboard →View and customize shortcuts →  Custom***.
 2. Click on **Add shortcut** and fill the form:
    - Shortcut name: `Toggle Dark-Light`
-   - Command: `/home/mario/script/darklight/darklight.sh`
+   - Command: `/home/mario/script/darklight/darklight.sh`<br>Remember to change **mario** user with your user name.
    - Click on **Add another keybinding** and insert the combination making sure it's not in use for other actions. In my case I have chosen `super + d`.
 
 # The alias
