@@ -1,6 +1,6 @@
 # Disclaimer
 
-This repo contains a workaround to quickly toggle **light/dark** theme in [COSMIC Desktop](https://system76.com/cosmic) without opening COSMIC Settings. It doesn't pretend to be a "professional" solution, there might be better ways to do that.
+This repo contains a workaround to quickly toggle **light/dark** theme in [COSMIC Desktop](https://system76.com/cosmic) without opening **COSMIC Settings**. It doesn't pretend to be a "professional" solution, there might be better ways to do that.
 
 # How it works
 
@@ -15,7 +15,7 @@ If the light theme is in use there will be:
 false
 ```
 
-The idea is to create a bash script that turns light theme into dark by changing `false` into `true` and vice versa. This command will be used in two different way:
+The idea is to create a bash script that turns light theme into dark by changing `false` into `true` and vice versa. This command will be used in different ways:
 
 - clicking on a custom icon which will appear in the **Application** menu;
 - keyboard shortcut;
@@ -48,7 +48,7 @@ chmod u+x script/darklight/darklight.sh
 
 # The icon
 
-To create an icon able to toggle dark/light theme we need to create the `darklight.desktop` file inside `~/.local/share/applications/`.
+To create an icon able to toggle dark/light theme when clicked, we need to create the `darklight.desktop` file inside `~/.local/share/applications/`.
 
 As an example we consider a generic user **mario** (home folder will be `/home/mario`) and the `icon.png` inside `script/darklight/` folder.
 
@@ -75,6 +75,12 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
 
 3. Save the file and close it. If you don't find the icon in the Application menu just restart the session.
 
+Here a couple of screen-shots of the menu icon in both situation with light theme:
+
+
+![Light theme](screenshot_light.png "Light")
+
+
 # The keyboard shortcut
 
 As an example we consider a generic user **mario** (home folder will be `/home/mario`).
@@ -87,14 +93,14 @@ As an example we consider a generic user **mario** (home folder will be `/home/m
 
 # The alias
 
-We can create an *alias*, a short command that can be run inside the terminal.<br>
+We can create an *alias*, a short command that can be run inside the terminal.
 
 1. Inside your home you'll find the `.bashrc`hidden file. Open it and add a line like this:
     ```
     alias dl='./script/darklight/darklight.sh'
     ```
 
-    If you prefer another a different command change **dl** with something of your choice making sure it's not already in use.
+    If you prefer another short command change **dl** with something of your choice making sure it's not already in use.
 1. Save and close the file.
 1. Restart the terminal.
 
