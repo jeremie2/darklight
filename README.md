@@ -2,6 +2,9 @@
 
 This repo contains a workaround to quickly toggle **light/dark** theme in [COSMIC Desktop](https://system76.com/cosmic) without opening **COSMIC Settings**. It doesn't pretend to be a "professional" solution, there might be better ways to do that.
 
+- See thread on [Reddit](https://www.reddit.com/r/pop_os/comments/1o3pbyh/toggle_darklight_theme_workaround_cosmic_desktop/)
+- Video on [YouTube](https://www.youtube.com/watch?v=BJ-MY3ILLQM)
+
 # How it works
 
 If the dark theme is in use, then inside `$HOME/.config/cosmic/com.system76.CosmicTheme.Mode/v1/is_dark` file there will be the string:
