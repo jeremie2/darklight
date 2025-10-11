@@ -105,7 +105,7 @@ We can create an *alias*, a short command that can be run inside the terminal.
 
 1. Inside your home you'll find the `.bashrc`hidden file. Open it and add a line like this:
     ```
-    alias dl='./script/darklight/darklight.sh'
+    alias dl='$HOME/script/darklight/darklight.sh'
     ```
 
     If you prefer another short command change **dl** with something of your choice making sure it's not already in use.
