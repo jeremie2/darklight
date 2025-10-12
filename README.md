@@ -5,6 +5,9 @@ This repo contains a workaround to quickly toggle **light/dark** theme in [COSMI
 - See thread on [Reddit](https://www.reddit.com/r/pop_os/comments/1o3pbyh/toggle_darklight_theme_workaround_cosmic_desktop/)
 - Video on [YouTube](https://www.youtube.com/watch?v=BJ-MY3ILLQM)
 
+**UPDATE!**
+*From the related discussion on Reddit it comes out that there is already an applet able to show a toggle theme button. Although it was created to change the brightness of external monitors, it features a switcher to change the theme. It's called **External Monitor Brightness** and it can be installed from the COSMIC Store.*
+
 # How it works
 
 If the dark theme is in use, then inside `$HOME/.config/cosmic/com.system76.CosmicTheme.Mode/v1/is_dark` file there will be the string:
