@@ -1,12 +1,14 @@
+**UPDATE!**
+
+*Finally a COSMIC applet to switch between light/dark mode has been created: **Mode Toggle** ([GitHub repo](https://github.com/cosmic-ext-orbit/cosmic-ext-applet-mode-toggle)). You'll find it into **COSMIC app store**.
+Thank you Eduardo Flores [edfloreshz](https://github.com/edfloreshz)! 😃👍*
+
 # Disclaimer
 
 This repo contains a workaround to quickly toggle **light/dark** theme in [COSMIC Desktop](https://system76.com/cosmic) without opening **COSMIC Settings**. It doesn't pretend to be a "professional" solution, there might be better ways to do that.
 
 - See thread on [Reddit](https://www.reddit.com/r/pop_os/comments/1o3pbyh/toggle_darklight_theme_workaround_cosmic_desktop/)
 - Video on [YouTube](https://www.youtube.com/watch?v=BJ-MY3ILLQM)
-
-**UPDATE!**
-*From the related discussion on Reddit it comes out that there is already an applet able to show a toggle theme button. Although it was created to change the brightness of external monitors, it features a switcher to change the theme. It's called **External Monitor Brightness** and it can be installed from the COSMIC Store.*
 
 # How it works
 
